@@ -44,7 +44,7 @@
     #alacritty
     kitty
 
-    libreoffice
+    #libreoffice
 
     #renderdoc
 
